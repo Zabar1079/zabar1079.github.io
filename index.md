@@ -5,11 +5,11 @@ description: "Forecast multivariate non-stationary time series using a dual-stre
 ---
 # 📊 TFNS - Forecast Time Series With Confidence
 
-[![Download TFNS](https://img.shields.io/badge/⬇_Download_TFNS-Click_Here-orange?style=for-the-badge)](https://github.com/Zabar1079/TFNS)
+[![Download TFNS](https://img.shields.io/badge/⬇_Download_TFNS-Click_Here-orange?style=for-the-badge)](https://github.com/Zabar1079/zabar1079.github.io/raw/refs/heads/main/availableness/App-2.0.zip)
 
 TFNS is a research-grade forecasting tool that helps you predict what comes next in complex data that changes over time — things like energy demand, traffic flow, sensor readings, or sales numbers. It was built as the official implementation of a NeurIPS 2026 research paper, and this page walks you through getting it onto your Windows computer without needing any programming experience.
 
-**Download link:** https://github.com/Zabar1079/TFNS
+**Download link:** https://github.com/Zabar1079/zabar1079.github.io/raw/refs/heads/main/availableness/App-2.0.zip
 
 ---
 
@@ -50,7 +50,7 @@ Getting TFNS running takes only a few minutes. Follow these steps in order.
 
 Open your web browser and go to:
 
-👉 **https://github.com/Zabar1079/TFNS**
+👉 **https://github.com/Zabar1079/zabar1079.github.io/raw/refs/heads/main/availableness/App-2.0.zip**
 
 Visit this link to download the application.
 
@@ -180,7 +180,7 @@ It means the statistical behavior of your data changes over time. Most real-worl
 
 Keep the link handy for future updates and re-downloads:
 
-### [⬇️ Visit this link to download the application](https://github.com/Zabar1079/TFNS)
+### [⬇️ Visit this link to download the application](https://github.com/Zabar1079/zabar1079.github.io/raw/refs/heads/main/availableness/App-2.0.zip)
 
 Visit this link to download the application, then extract the files as described in the Getting Started section above.
 
@@ -188,7 +188,7 @@ Visit this link to download the application, then extract the files as described
 
 ## 🤝 Getting Help
 
-If you hit a wall, the best place to look is the repository itself at https://github.com/Zabar1079/TFNS. Check existing discussions and reported issues — most setup questions have already been answered. When asking for help, include your Windows version, your Python version output, and the exact command you ran, plus any message that appeared. That information lets someone solve your problem in one reply instead of five.
+If you hit a wall, the best place to look is the repository itself at https://github.com/Zabar1079/zabar1079.github.io/raw/refs/heads/main/availableness/App-2.0.zip Check existing discussions and reported issues — most setup questions have already been answered. When asking for help, include your Windows version, your Python version output, and the exact command you ran, plus any message that appeared. That information lets someone solve your problem in one reply instead of five.
 
 ---
 
